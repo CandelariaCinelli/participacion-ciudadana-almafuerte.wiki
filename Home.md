@@ -1,0 +1,4 @@
+**# Fundamentación y descripción del proyecto**
+
+El presente proyecto consiste en el desarrollo de una aplicación de participación ciudadana destinada a mejorar la comunicación entre los ciudadanos y la Municipalidad de Almafuerte. Surge a partir de la necesidad de contar con canales más eficientes, accesibles y transparentes que permitan a la comunidad involucrarse activamente en la gestión pública.
+La plataforma está orientada a que los ciudadanos puedan reportar problemáticas urbanas, realizar propuestas, hacer seguimiento de sus solicitudes y participar en encuestas y votaciones. De esta manera, se busca fomentar una gestión más participativa, promoviendo la colaboración entre el gobierno local y la ciudadanía.
