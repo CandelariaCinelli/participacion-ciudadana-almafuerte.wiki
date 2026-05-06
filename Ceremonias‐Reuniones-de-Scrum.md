@@ -18,4 +18,4 @@ En clases el grupo realizo lo siguiente:
 * Se establecieron los diferentes perfiles de usuarios (o roles) del proyecto.
 (https://docs.google.com/document/d/1j-RitmfBsYNFkhWGHuv7td6u4CDHypDJYAo432fFZh0/edit?usp=drive_link)
 * Se completo la redacción de las funcionalidades y de las historias de usuario principales.(https://docs.google.com/document/d/1pHJjuKGUykJ0hLdTQs3xosKya1o8hkte-X10dkIojZE/edit?usp=drive_link)
-* Se realizo una primera versión de lo que podría ser el modelo de negocios del proyecto.([url](https://docs.google.com/document/d/1SrBex996nQnKlGM6jia7TmzYmY4bfFAVL_oEaNUkpbI/edit?usp=drive_link))
+* Se realizo una primera versión de lo que podría ser el modelo de negocios del proyecto.(https://docs.google.com/document/d/1SrBex996nQnKlGM6jia7TmzYmY4bfFAVL_oEaNUkpbI/edit?usp=drive_link)
