@@ -19,3 +19,21 @@ En clases el grupo realizo lo siguiente:
 (https://docs.google.com/document/d/1j-RitmfBsYNFkhWGHuv7td6u4CDHypDJYAo432fFZh0/edit?usp=drive_link)
 * Se completo la redacción de las funcionalidades y de las historias de usuario principales.(https://docs.google.com/document/d/1pHJjuKGUykJ0hLdTQs3xosKya1o8hkte-X10dkIojZE/edit?usp=drive_link)
 * Se realizo una primera versión de lo que podría ser el modelo de negocios del proyecto.(https://docs.google.com/document/d/1SrBex996nQnKlGM6jia7TmzYmY4bfFAVL_oEaNUkpbI/edit?usp=drive_link)
+
+## Dayly 19/03/2026
+Se realiza la primera entrega de toda la documentación
+
+# Sprint 2
+
+## Dayly 20/03/2026
+Se crean bocetos (simples tipo [wireframe] de cada pantalla/página utilizando la plataforma Penpot.
+Se comienza con la construcción de diagramas de casos de uso en base a los documentos de funcionalidades, perfiles e historias de usuario.
+
+## Dayly 27/03/2026
+Se comienza la construcción de diagramas dinámicos: de actividad y de secuencia.
+
+## Dayly 04/05/2026
+ Se empieza el diseño API backend
+
+## Dayly 10/05/2026
+Se entregan los prototipos de las pantallas, los diagramas y el diseño de Api backend
