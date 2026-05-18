@@ -77,3 +77,15 @@ Usando la plataforma Kallithea del servidor en [ClaseVirtual], cada integrante c
 - La lider creó el repositorio del proyecto en Kallithea bajo el grupo correspondiente (como privado y con estadísticas), y se hizo un primer "push" siguiendo las indicaciones que aparecen en "Quick Start". Luego, dio permisos de escritura al grupo como un todo.
 
 
+# Review
+
+Funcionalidades completadas: 
+* Diagrama de casos de uso finalizado y aprobado
+* Wireframes interactivos y finalizados
+* Diagrama de Clases aprobado
+* Diagrama de Actividad hecho
+
+Demostración / Evidencia: [Sitio Web-Ciudadano](https://design.penpot.app/#/workspace?team-id=29a60c49-971d-80dc-8007-e6a4186573b5&file-id=ceed1600-61c0-8087-8007-e6a45fa06e00&page-id=ceed1600-61c0-8087-8007-e6a45fa06e01)
+!(<img width="560" height="695" alt="PaginaPrincipal(1)" src="https://github.com/user-attachments/assets/7c0ab4bc-ceea-4c50-bf18-5078da666394" />)
+
+Feedback (Retroalimentación): El product backlog aprobó lo que el equipo hizo 
