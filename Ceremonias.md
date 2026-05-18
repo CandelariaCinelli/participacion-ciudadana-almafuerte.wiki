@@ -1,3 +1,32 @@
+# Planning Sprint 1
+📅 Fecha del Sprint
+
+25/03/2026
+
+🎯 Objetivo del Sprint
+
+
+Organización del grupo y elección del líder.
+Definición de la idea del proyecto.
+Investigación de proyectos similares.
+Redacción de funcionalidades.
+Elaboración de historias de usuario.
+Definición de perfiles/roles.
+Nombre y descripción del sistema.
+Primera versión del modelo de negocios.
+Primera entrega de documentación.
+
+🧩 Alcance del Sprint
+
+En este sprint se buscará:
+
+✅ Revisar y corregir la documentación entregada.
+✅ Organizar las funcionalidades por prioridad.
+✅ Definir arquitectura inicial del sistema.
+✅ Preparar backlog técnico y funcional.
+
+
+
 # Reuniones de Scrum (Daylys)
 
 ##  Sprint 1
@@ -46,3 +75,5 @@ Se entregan los prototipos de las pantallas, los diagramas y el diseño de Api b
 Usando la plataforma Kallithea del servidor en [ClaseVirtual], cada integrante creaó su cuenta con el email correcto (el mismo a usar en Mercurial en local).
 - La lider de equipo en su computadora local creó un directorio con el nombre del proyecto, y dentro del mismo los subdirectorios "Frontend" y "Backend". En el de backend se creó un proyecto inicial con Spring Initializer, y se hizo un primer commit con Mercurial.
 - La lider creó el repositorio del proyecto en Kallithea bajo el grupo correspondiente (como privado y con estadísticas), y se hizo un primer "push" siguiendo las indicaciones que aparecen en "Quick Start". Luego, dio permisos de escritura al grupo como un todo.
+
+
