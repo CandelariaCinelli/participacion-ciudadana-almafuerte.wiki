@@ -42,5 +42,5 @@ Se entregan los prototipos de las pantallas, los diagramas y el diseño de Api b
 
 ## Dayly 13/05/2026
 Usando la plataforma Kallithea del servidor en [ClaseVirtual], cada integrante creaó su cuenta con el email correcto (el mismo a usar en Mercurial en local).
-- La lider de equipo en su computadora local creó un directorio con el nombre del proyecto, y dentro del mismo los subdirectorios "Frontend" y "Backend". - En el de backend se creó un proyecto inicial con Spring Initializer, y se hizo un primer commit con Mercurial.
+- La lider de equipo en su computadora local creó un directorio con el nombre del proyecto, y dentro del mismo los subdirectorios "Frontend" y "Backend". En el de backend se creó un proyecto inicial con Spring Initializer, y se hizo un primer commit con Mercurial.
 - La lider creó el repositorio del proyecto en Kallithea bajo el grupo correspondiente (como privado y con estadísticas), y se hizo un primer "push" siguiendo las indicaciones que aparecen en "Quick Start". Luego, dio permisos de escritura al grupo como un todo.
