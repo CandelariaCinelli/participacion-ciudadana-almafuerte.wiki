@@ -29,7 +29,7 @@ En este sprint se buscará:
 
 # Reuniones de Scrum (Daylys)
 
-##  Sprint 1
+** Sprint 1**
 
 Dayly 25/03/2026
 * Organización de los grupos
@@ -54,7 +54,7 @@ En clases el grupo realizo lo siguiente:
  Dayly 19/03/2026
 Se realiza la primera entrega de toda la documentación
 
-## Sprint 2
+**Sprint 2**
 
 Dayly 20/03/2026
 Se crean bocetos (simples tipo [wireframe] de cada pantalla/página utilizando la plataforma Penpot.
@@ -69,7 +69,7 @@ Se comienza la construcción de diagramas dinámicos: de actividad y de secuenci
  Dayly 10/05/2026
 Se entregan los prototipos de las pantallas, los diagramas y el diseño de Api backend
 
-## Sprint 3
+**Sprint 3**
 
  Dayly 13/05/2026
 Usando la plataforma Kallithea del servidor en [ClaseVirtual], cada integrante creaó su cuenta con el email correcto (el mismo a usar en Mercurial en local).
