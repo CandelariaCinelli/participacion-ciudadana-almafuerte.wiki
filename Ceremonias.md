@@ -1,17 +1,19 @@
-# Sprint 1
+# Reuniones de Scrum (Daylys)
 
-## Dayly 25/03/2026
+##  Sprint 1
+
+### Dayly 25/03/2026
 * Organización de los grupos
 * Se define el líder del grupo.
 * Pensar en el tema para el proyecto
 
-## Dayly 08/03/2026
+### Dayly 08/03/2026
 El grupo redacto: 
 * Lista de funcionalidades para el proyecto propuesto.
 * Historias de usuario
 * Información sobre proyectos similares(https://docs.google.com/document/d/1gUN080q-hn9u2-kySv4cBZ5USD3vveWVCeokhUvOJfs/edit?usp=drive_link)
 
-## Dayly 15/03/2026
+### Dayly 15/03/2026
 En clases el grupo realizo lo siguiente: 
 * Se definió un nombre para el proyecto (AlmaVota), una descripción corta, y una descripción larga
 (https://docs.google.com/document/d/13JEB2b3qnRc9oWn55gEXcBVfNk7hbCmzFpUs0AWUQTc/edit?usp=drive_link)
@@ -20,27 +22,27 @@ En clases el grupo realizo lo siguiente:
 * Se completo la redacción de las funcionalidades y de las historias de usuario principales.(https://docs.google.com/document/d/1pHJjuKGUykJ0hLdTQs3xosKya1o8hkte-X10dkIojZE/edit?usp=drive_link)
 * Se realizo una primera versión de lo que podría ser el modelo de negocios del proyecto.(https://docs.google.com/document/d/1SrBex996nQnKlGM6jia7TmzYmY4bfFAVL_oEaNUkpbI/edit?usp=drive_link)
 
-## Dayly 19/03/2026
+### Dayly 19/03/2026
 Se realiza la primera entrega de toda la documentación
 
-# Sprint 2
+## Sprint 2
 
-## Dayly 20/03/2026
+### Dayly 20/03/2026
 Se crean bocetos (simples tipo [wireframe] de cada pantalla/página utilizando la plataforma Penpot.
 Se comienza con la construcción de diagramas de casos de uso en base a los documentos de funcionalidades, perfiles e historias de usuario.
 
-## Dayly 27/03/2026
+### Dayly 27/03/2026
 Se comienza la construcción de diagramas dinámicos: de actividad y de secuencia.
 
-## Dayly 04/05/2026
+### Dayly 04/05/2026
  Se empieza el diseño API backend
 
-## Dayly 10/05/2026
+### Dayly 10/05/2026
 Se entregan los prototipos de las pantallas, los diagramas y el diseño de Api backend
 
-# Sprint 3
+## Sprint 3
 
-## Dayly 13/05/2026
+### Dayly 13/05/2026
 Usando la plataforma Kallithea del servidor en [ClaseVirtual], cada integrante creaó su cuenta con el email correcto (el mismo a usar en Mercurial en local).
 - La lider de equipo en su computadora local creó un directorio con el nombre del proyecto, y dentro del mismo los subdirectorios "Frontend" y "Backend". En el de backend se creó un proyecto inicial con Spring Initializer, y se hizo un primer commit con Mercurial.
 - La lider creó el repositorio del proyecto en Kallithea bajo el grupo correspondiente (como privado y con estadísticas), y se hizo un primer "push" siguiendo las indicaciones que aparecen en "Quick Start". Luego, dio permisos de escritura al grupo como un todo.
