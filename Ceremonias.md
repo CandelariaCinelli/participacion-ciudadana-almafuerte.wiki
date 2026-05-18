@@ -1,31 +1,11 @@
-# Planning Sprint 1
-📅 Fecha del Sprint
+# Sprint 1 – Planning
 
-25/03/2026
+Proyecto: AlmaVota
+Período estimado: 08/03/2026 al 19/03/2026
 
-🎯 Objetivo del Sprint
+Objetivo del Sprint
 
-
-Organización del grupo y elección del líder.
-Definición de la idea del proyecto.
-Investigación de proyectos similares.
-Redacción de funcionalidades.
-Elaboración de historias de usuario.
-Definición de perfiles/roles.
-Nombre y descripción del sistema.
-Primera versión del modelo de negocios.
-Primera entrega de documentación.
-
-🧩 Alcance del Sprint
-
-En este sprint se buscará:
-
-✅ Revisar y corregir la documentación entregada.
-✅ Organizar las funcionalidades por prioridad.
-✅ Definir arquitectura inicial del sistema.
-✅ Preparar backlog técnico y funcional.
-
-
+Definir la idea general del proyecto, organizar el equipo de trabajo y construir la documentación inicial necesaria para establecer las bases funcionales y organizativas del sistema.
 
 # Reuniones de Scrum (Daylys)
 
@@ -53,6 +33,15 @@ En clases el grupo realizo lo siguiente:
 
  Dayly 19/03/2026
 Se realiza la primera entrega de toda la documentación
+
+# Sprint 2 – Planning
+
+Proyecto: AlmaVota
+Período estimado: 20/03/2026 al 10/05/2026
+
+Objetivo del Sprint
+
+Diseñar la estructura funcional y técnica del sistema mediante prototipos visuales, diagramas UML y definición inicial de la API backend para dejar preparada la etapa de desarrollo.
 
 **Sprint 2**
 
