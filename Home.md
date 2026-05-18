@@ -1,5 +1,5 @@
 # Proyecto AlmaVota
-## Tabla de Contenidos
+Tabla de Contenidos
 
 📌 **Fundamentación**
 
