@@ -1,3 +1,5 @@
+# Descripción de Diagrama de Clases 
+
 Un diagrama de clases es una representación gráfica que muestra la estructura interna de un sistema, describiendo las clases que lo componen, sus atributos, métodos y las relaciones entre ellas.
 
 Diagrama de la clase Ciudadano:
