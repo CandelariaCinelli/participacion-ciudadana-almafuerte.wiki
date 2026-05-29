@@ -76,7 +76,7 @@ Comienzo del repo del proyecto
 Dayly 25/05/26
 Comienzo programación backend
 - El equipo comenzo programando las Entity y los Repository. 
-- Luego se crearon los Service y finalmente los Controllers.
+- Luego se crearon los Service y los Controllers.
 - Finalmente se implementaron las llamadas API del CRUD de todas las entitiy principales del proyecto.
 
 # Review
