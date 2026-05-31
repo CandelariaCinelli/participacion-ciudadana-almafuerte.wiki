@@ -92,6 +92,15 @@ Funcionalidades completadas:
 * Wireframes interactivos y finalizados
 * Diagrama de Clases aprobado
 * Diagrama de Actividad hecho
+* Configuración y puesta en funcionamiento del repositorio colaborativo en Kallithea.
+* Creación e inicialización del proyecto Backend utilizando Spring Boot.
+* Configuración de la estructura base del proyecto y archivo .hgignore.
+* Implementación de las entidades principales del sistema.
+* Desarrollo de los Repository para acceso a datos.
+* Implementación de la capa Service con la lógica de negocio.
+* Desarrollo de los Controllers para exponer las APIs REST.
+* Implementación completa de operaciones CRUD para las entidades principales del sistema.
+* Integración del backend con PostgreSQL
 
 Demostración / Evidencia: [Sitio Web-Ciudadano](https://design.penpot.app/#/workspace?team-id=29a60c49-971d-80dc-8007-e6a4186573b5&file-id=ceed1600-61c0-8087-8007-e6a45fa06e00&page-id=ceed1600-61c0-8087-8007-e6a45fa06e01)
 
