@@ -33,6 +33,7 @@ En clases el grupo realizo lo siguiente:
  Dayly 19/04/2026
 Se realiza la primera entrega de toda la documentación
 
+**Sprint 2** 
 # Sprint 2 – Planning
 
 Proyecto: AlmaVota
@@ -42,7 +43,6 @@ Objetivo del Sprint
 
 Diseñar la estructura funcional y técnica del sistema mediante prototipos visuales, diagramas UML y definición inicial de la API backend para dejar preparada la etapa de desarrollo.
 
-**Sprint 2**
 
 Dayly 20/04/2026
 Se crean bocetos (simples tipo [wireframe] de cada pantalla/página utilizando la plataforma Penpot.
@@ -57,7 +57,12 @@ Se comienza la construcción de diagramas dinámicos: de actividad y de secuenci
  Dayly 10/05/2026
 Se entregan los prototipos de las pantallas, los diagramas y el diseño de Api backend
 
-**Sprint 3**
+**Sprint 3** 
+# Sprint 3 – Planning
+
+Objetivo:
+
+Desarrollar la estructura inicial del backend de AlmaVota mediante Spring Boot y PostgreSQL, implementando las operaciones CRUD de las entidades principales del sistema y asegurando el trabajo colaborativo del equipo a través del repositorio compartido en Kallithea.
 
  Dayly 13/05/2026
 Usando la plataforma Kallithea del servidor en [ClaseVirtual], cada integrante creó su cuenta con el email correcto (el mismo a usar en Mercurial en local).
