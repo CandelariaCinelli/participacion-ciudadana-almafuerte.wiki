@@ -59,6 +59,7 @@ Se entregan los prototipos de las pantallas, los diagramas y el diseño de Api b
 
 **Sprint 3** 
 # Sprint 3 – Planning
+Período estimado: 13/05/2026 al 30/05/2026
 
 Objetivo:
 
