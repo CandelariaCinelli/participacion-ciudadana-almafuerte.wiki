@@ -60,22 +60,22 @@ Se entregan los prototipos de las pantallas, los diagramas y el diseño de Api b
 **Sprint 3**
 
  Dayly 13/05/2026
-Usando la plataforma Kallithea del servidor en [ClaseVirtual], cada integrante creaó su cuenta con el email correcto (el mismo a usar en Mercurial en local).
-- La lider de equipo en su computadora local creó un directorio con el nombre del proyecto, y dentro del mismo los subdirectorios "Frontend" y "Backend". En el de backend se creó un proyecto inicial con Spring Initializer, y se hizo un primer commit con Mercurial.
+Usando la plataforma Kallithea del servidor en [ClaseVirtual], cada integrante creó su cuenta con el email correcto (el mismo a usar en Mercurial en local).
+- La lider de equipo en su computadora local creó un directorio con el nombre del proyecto "AlmaVota".
 - La lider creó el repositorio del proyecto en Kallithea bajo el grupo correspondiente (como privado y con estadísticas), y se hizo un primer "push" siguiendo las indicaciones que aparecen en "Quick Start". Luego, dio permisos de escritura al grupo como un todo.
 
  Dayly 18/05/2026
 Comienzo del repo del proyecto
 - La líder del equipo creo un proyecto vacío para comenzar, ubicado en el grupo de repos correspondiente.
-- Hacer un primer commit INICIAL que contenga un solo archivo de nombre README.md con el nombre y la descripción corta del proyecto.
-- Luego todos los integrantes (incluido el líder) hicieron un "hg clone" desde el server parar tener todos ese mismo archivo, en la misma ubicación en local.
+- Se hizo un primer commit INICIAL que contuvo un solo archivo de nombre README.md con el nombre y la descripción corta del proyecto.
+- Luego todos los integrantes (incluido el líder) hicieron un "hg clone" desde el server para tener todos ese mismo archivo, en la misma ubicación en local.
 - Luego, otro integrante incorporo los archivos del SPRINT1 en un subdirectorio "Especificaciones" (solo los archivos .md) e hizo un primer "tag" en la rama principal con el nombre de versión "0.1", luego subió todo con "push".
 - Luego, otro integrante colocó los archivos del SPRINT 2 en un subdirectorio "Diseño" (solo los archivos .puml) e hizo un segundo "tag" en la rama principal, de nombre "0.2", e hizo un "push". Todos los integrantes hicieron "pull" y controlaron que todos tengan lo mismo.
 - Luego, otro integrante dio inicio el SPRINT 3 creando un proyecto vacío de Spring Boot con SpringInitializer, y lo colocó en el repositorio en un subdirectorio "Backend". También se creo un archivo ".hgignore" en la raíz del proyecto. Se verificó que todos los integrantes tengan una copia exacta en local de ese repositorio antes de arrancar IntelliJ.
 
 Dayly 25/05/26
-Comienzo programación backend
-- El equipo comenzo programando las Entity y los Repository. 
+Comienzo de programación backend
+- El equipo comenzó programando las Entity y los Repository. 
 - Luego se crearon los Service y los Controllers.
 - Finalmente se implementaron las llamadas API del CRUD de todas las entitiy principales del proyecto.
 
@@ -100,9 +100,11 @@ Feedback (Retroalimentación): El product backlog aprobó lo que el equipo hizo
 * Buena comunicación al diseñar el diagrama de clases
 * Cumplimos los tiempos estimados
 * PlantUML nos permitió colaborar en tiempo real y agilizar la creación de los diagramas
-* La division de las tareas fue equitativa
+* La división de las tareas fue equitativa
 
 
 ¿Qué salió mal?: 
 * Fallo en la interacción del wireframe del Administrador web
-* inexactitud en el Diagrama de Gantt , fue todo estimativo
+* Inexactitud en el Diagrama de Gantt , fue todo estimativo
+* Hubo errores en la descarga de los programas y versiones necesarias para el trabajo
+* Hubo algunas demoras porque algunos archivos tenían caracteres especiales y al subirlos luego marcaba error para visualizarlos.
