@@ -6,7 +6,7 @@ Período estimado: 08/03/2026 al 19/03/2026
 Objetivo del Sprint
 
 Definir la idea general del proyecto, organizar el equipo de trabajo y construir la documentación inicial necesaria para establecer las bases funcionales y organizativas del sistema.
-# Reuniones de Scrum (Daylys)
+
 
 **Sprint 1** 
 
