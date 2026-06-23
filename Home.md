@@ -16,7 +16,7 @@ La plataforma está orientada a permitir que los ciudadanos puedan:
 
 De esta manera, se busca fortalecer la participación ciudadana y mejorar la toma de decisiones a nivel municipal.
 
-## 🎯 Objetivos del Proyecto
+🎯 **Objetivos del Proyecto**
 
 * **General:** Desarrollar una plataforma digital transparente y accesible que fortalezca la participación ciudadana y optimice los canales de comunicación con la Municipalidad de Almafuerte.
 
