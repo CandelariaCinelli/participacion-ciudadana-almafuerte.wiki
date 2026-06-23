@@ -130,5 +130,17 @@ Feedback (Retroalimentación): El product backlog aprobó lo que el equipo hizo.
 **¿Por qué documentaron las ceremonias?**
 Documentamos las ceremonias de Scrum por tres razones principales:
 1. **Control:** Al registrar el *Sprint Planning*, las *Reviews* y las *Retrospectives*, mantuvimos un historial claro de los compromisos asumidos, el alcance de cada Sprint y el cumplimiento de los tiempos estimados.
+
 2. **Mejorar la Coordinación del Equipo:** Nos sirvió como una guía de trabajo diaria para asegurar que la división de tareas se mantuviera equitativa y para centralizar las decisiones de diseño arquitectónico y de negocio.
+
 3. **Visibilidad y Transparencia:** Permite que cualquier stackholder, docente o miembro del equipo entienda la evolución del proyecto AlmaVota, cómo se gestionaron los imprevistos y bajo qué criterios se priorizaron las funcionalidades de participación ciudadana.
+
+
+**¿Qué información registraron en cada retrospectiva?**
+En cada retrospectiva nos enfocamos en capturar datos cualitativos sobre el desempeño del equipo y las herramientas técnicas: 
+
+* **Aspectos Positivos (Qué salió bien):** Registramos los éxitos en la dinámica grupal, como la buena comunicación al diseñar el diagrama de clases, la efectividad del trabajo colaborativo en tiempo real usando PlantUML y la equidad en el reparto de tareas.
+
+* **Oportunidades de Mejora (Qué salió mal):** Identificamos fallos técnicos y de planificación, tales como errores de interacción en los wireframes del Administrador web, la inexactitud inicial del Diagrama de Gantt (por ser meramente estimativo) y problemas técnicos con las versiones de software o errores de codificación en caracteres especiales al subir archivos.
+
+* **Acciones de Cambio:** A partir de estos registros, el foco se puso en ajustar la precisión de las estimaciones futuras y en estandarizar el entorno de desarrollo para evitar demoras en las descargas y problemas de compatibilidad.
