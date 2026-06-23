@@ -107,19 +107,28 @@ Demostración / Evidencia: [Sitio Web-Ciudadano](https://design.penpot.app/#/wor
 !(<img width="560" height="695" alt="PaginaPrincipal(1)" src="https://github.com/user-attachments/assets/7c0ab4bc-ceea-4c50-bf18-5078da666394" />)
 
 
-Feedback (Retroalimentación): El product backlog aprobó lo que el equipo hizo 
+Feedback (Retroalimentación): El product backlog aprobó lo que el equipo hizo.
 
 # Retrospective
 
 ¿Qué salió bien?: 
-* Buena comunicación al diseñar el diagrama de clases
-* Cumplimos los tiempos estimados
-* PlantUML nos permitió colaborar en tiempo real y agilizar la creación de los diagramas
-* La división de las tareas fue equitativa
+* Buena comunicación al diseñar el diagrama de clases.
+* Cumplimos los tiempos estimados.
+* PlantUML nos permitió colaborar en tiempo real y agilizar la creación de los diagramas.
+* La división de las tareas fue equitativa.
 
 
 ¿Qué salió mal?: 
-* Fallo en la interacción del wireframe del Administrador web
-* Inexactitud en el Diagrama de Gantt , fue todo estimativo
-* Hubo errores en la descarga de los programas y versiones necesarias para el trabajo
+* Fallo en la interacción del wireframe del Administrador web.
+* Inexactitud en el Diagrama de Gantt , fue todo estimativo.
+* Hubo errores en la descarga de los programas y versiones necesarias para el trabajo.
 * Hubo algunas demoras porque algunos archivos tenían caracteres especiales y al subirlos luego marcaba error para visualizarlos.
+
+
+#❓ Preguntas de Reflexión sobre el Proceso
+
+**¿Por qué documentaron las ceremonias?**
+Documentamos las ceremonias de Scrum por tres razones principales:
+1. **Control:** Al registrar el *Sprint Planning*, las *Reviews* y las *Retrospectives*, mantuvimos un historial claro de los compromisos asumidos, el alcance de cada Sprint y el cumplimiento de los tiempos estimados.
+2. **Mejorar la Coordinación del Equipo:** Nos sirvió como una guía de trabajo diaria para asegurar que la división de tareas se mantuviera equitativa y para centralizar las decisiones de diseño arquitectónico y de negocio.
+3. **Visibilidad y Transparencia:** Permite que cualquier stackholder, docente o miembro del equipo entienda la evolución del proyecto AlmaVota, cómo se gestionaron los imprevistos y bajo qué criterios se priorizaron las funcionalidades de participación ciudadana.
