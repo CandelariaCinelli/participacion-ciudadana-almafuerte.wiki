@@ -125,7 +125,7 @@ Feedback (Retroalimentación): El product backlog aprobó lo que el equipo hizo.
 * Hubo algunas demoras porque algunos archivos tenían caracteres especiales y al subirlos luego marcaba error para visualizarlos.
 
 
-#❓ Preguntas de Reflexión sobre el Proceso
+# ❓Preguntas de Reflexión sobre el Proceso
 
 **¿Por qué documentaron las ceremonias?**
 Documentamos las ceremonias de Scrum por tres razones principales:
