@@ -22,5 +22,4 @@ El sistema debe denegar el acceso y notificar al usuario con un mensaje claro, e
 El sistema impidió el acceso correctamente y mostró la alerta en pantalla: *"Credenciales inválidas. Verifica tu correo y contraseña.
 
 📸 Evidencia
-![Evidencia de credenciales no registradas]
-(<img width="885" height="627" alt="image" src="https://github.com/user-attachments/assets/0f368354-bfef-4d64-9455-2ba8ceed48fd" />.png)
+![Evidencia de credenciales no registradas]<img width="885" height="627" alt="image" src="https://github.com/user-attachments/assets/0f368354-bfef-4d64-9455-2ba8ceed48fd" />
