@@ -23,4 +23,4 @@ El sistema impidió el acceso correctamente y mostró la alerta en pantalla: *"C
 
 📸 Evidencia
 
-<img width="885" height="627" alt="image" src="https://github.com/user-attachments/assets/0f368354-bfef-4d64-9455-2ba8ceed48fd"/>
+<img width="870" height="610" alt="image" src="https://github.com/user-attachments/assets/0f368354-bfef-4d64-9455-2ba8ceed48fd"/>
