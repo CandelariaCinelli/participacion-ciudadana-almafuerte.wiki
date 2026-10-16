@@ -1,26 +1,3 @@
-# **Pruebas Realizadas**
-
-
-📝 Caso de Prueba: Intento de inicio de sesión de usuario no registrado
-
-Ciudadano - Iniciar Sesión  
-**Tipo de Prueba:** Prueba Negativa (Validación de Existencia)
-
-📌 Descripción
-Se probó la respuesta del sistema al ingresar credenciales pertenecientes a una cuenta que no se encuentra registrada en la base de datos.
-
-👣 Pasos ejecutados
-1. Ingresar a la interfaz de "Ciudadano - Iniciar Sesión".
-2. Completar el campo *Correo Electrónico* con un correo no registrado: "pepitoperez@gmail.com".
-3. Completar el campo *Contraseña* con un valor cualquiera.
-4. Presionar el botón *"Iniciar Sesión"*.
-
-✅ Resultado Esperado
-El sistema debe denegar el acceso y notificar al usuario con un mensaje claro, evitando revelar información sensible de la base de datos pero indicando que la cuenta o credenciales no son válidas.
-
-🎯 Resultado Obtenido
-El sistema impidió el acceso correctamente y mostró la alerta en pantalla: *"Credenciales inválidas. Verifica tu correo y contraseña*."
-
-📸 Evidencia
-
-<img width="870" height="610" alt="image" src="https://github.com/user-attachments/assets/0f368354-bfef-4d64-9455-2ba8ceed48fd"/>
+[Plan de Pruebas:](https://docs.google.com/document/d/1YQta2p6GCTnS7T5DNLJ4rUhpcalUT5-BklxvD8YlcUg/edit?tab=t.0#heading=h.r6wqda7h3n9c)
+[Planilla de Casos de Prueba](https://docs.google.com/spreadsheets/d/1Sko6FZncTdZni6r4g2NGG24pQjxWDglG/edit?gid=1952750266#gid=1952750266)
+[Reporte de Bugs](url)
