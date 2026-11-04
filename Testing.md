@@ -7,6 +7,7 @@ Documentos y seguimiento
 - [Matriz de Trazabilidad — Google Sheets](https://docs.google.com/spreadsheets/d/1Sko6FZncTdZni6r4g2NGG24pQjxWDglG/edit?gid=208875240#gid=208875240)
 - [Tablero de bugs y seguimiento — GitHub Projects](https://github.com/users/CandelariaCinelli/projects/1)
 - [Issues del proyecto — GitHub](https://github.com/CandelariaCinelli/participacion-ciudadana-almafuerte/issues)
+- [Video de Testing](https://canva.link/d9mkcvcyjofbq8w)
 
 La documentación reúne 44 casos únicos. La planilla y sus evidencias pertenecen a la entrega de QA y no se incluyen en el repositorio Mercurial/Kallithea del código. Las diferencias entre requisitos iniciales e implementación vigente se registran como cambios de alcance.
 Alcance actual
