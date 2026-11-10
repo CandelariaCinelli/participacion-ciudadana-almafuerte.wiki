@@ -3,8 +3,8 @@ Proyecto: AlmaVota · Asignatura: Verificación y Validación de Programas
 Actualización: 01/11/2026 · Estado: cierre técnico con observaciones documentales
 Documentos y seguimiento
 - [Plan de Pruebas — Google Docs](https://docs.google.com/document/d/1YQta2p6GCTnS7T5DNLJ4rUhpcalUT5-BklxvD8YlcUg/edit)
-- [Planilla de Casos de Prueba — Google Sheets](https://docs.google.com/spreadsheets/d/1Sko6FZncTdZni6r4g2NGG24pQjxWDglG/edit?gid=1952750266#gid=1952750266)
-- [Matriz de Trazabilidad — Google Sheets](https://docs.google.com/spreadsheets/d/1Sko6FZncTdZni6r4g2NGG24pQjxWDglG/edit?gid=208875240#gid=208875240)
+- [Planilla de Casos de Prueba — Google Sheets](https://docs.google.com/spreadsheets/d/1eUIscV6nuDIKmIEZZzGw3fSIyLSvs8wI/edit?usp=sharing&ouid=114383076235281710569&rtpof=true&sd=true)
+- [Matriz de Trazabilidad — Google Sheets](https://docs.google.com/spreadsheets/d/1eUIscV6nuDIKmIEZZzGw3fSIyLSvs8wI/edit?gid=1414412777#gid=1414412777)
 - [Tablero de bugs y seguimiento — GitHub Projects](https://github.com/users/CandelariaCinelli/projects/1)
 - [Issues del proyecto — GitHub](https://github.com/CandelariaCinelli/participacion-ciudadana-almafuerte/issues)
 - [Video de Testing](https://canva.link/d9mkcvcyjofbq8w)
